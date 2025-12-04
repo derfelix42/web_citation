@@ -1,0 +1,8 @@
+body {}
+
+#citation {
+    border: 1px solid grey;
+    border-radius: 0.5em;
+    padding: 1em;
+    font-size: 1.1em;
+}
